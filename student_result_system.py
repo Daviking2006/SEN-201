@@ -14,3 +14,8 @@ for i in range(num_students):
     print("Name:", student_name)
     print("Total Score:", total_score)
     print("Average Score:", average_score)
+
+    if average_score >= 50:
+        print("Result: PASS")
+    else:
+        print("Result: FAIL")
